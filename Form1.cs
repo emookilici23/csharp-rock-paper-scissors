@@ -29,7 +29,12 @@ namespace Taş_Kağıt_Makas_C_
         string sonuc;
 
         private void oyna (string playersecim)
-        {   
+        {
+            if (string.IsNullOrWhiteSpace(textBox1.Text)) 
+            {
+                MessageBox.Show("Lütfen adınızı girin.","Hata",MessageBoxButtons.OK,MessageBoxIcon.Error);
+                return;
+            }
             string[] seceneklerss = { "Taş", "Kağıt", "Makas" };
             string pcsecim = seceneklerss[x.Next(0, 3)];
             string ad = Convert.ToString(textBox1.Text);
