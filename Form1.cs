@@ -29,7 +29,7 @@ namespace Taş_Kağıt_Makas_C_
         string sonuc;
 
         private void oyna (string playersecim)
-        {
+        {   
             string[] seceneklerss = { "Taş", "Kağıt", "Makas" };
             string pcsecim = seceneklerss[x.Next(0, 3)];
             string ad = Convert.ToString(textBox1.Text);
@@ -84,6 +84,11 @@ namespace Taş_Kağıt_Makas_C_
             label3.Text = "Oyun sıfırlandı";
             label2.Text = "RESET";
             
-        }     
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
