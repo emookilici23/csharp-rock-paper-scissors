@@ -49,19 +49,19 @@ namespace Taş_Kağıt_Makas_C_
                     (playersecim == "Makas" && pcsecim == "Kağıt"))
 
             {
-                sonuc = "Kazandın";
+                sonuc = ad +" "+"Kazandın!";
                 playerskor=playerskor+1;
             }
 
 
             else
             {
-                sonuc = "Aİ Kazandı";
+                sonuc = "Yapay Zeka Kazandı";
                 pcskor = pcskor + 1;
             }
 
-            label2.Text = ad + " :" + playersecim + " | Aİ : " + pcsecim + " | " + sonuc;
-            label3.Text = ad + " :" + playerskor + " | Aİ : " + pcskor + " | " + sonuc;
+            label2.Text = ad + " :" + playersecim + " | Yapay Zeka : " + pcsecim + " | " + sonuc;
+            label3.Text = ad + " :" + playerskor + " | Yapay Zeka : " + pcskor + " | " + sonuc;
 
 
         }
